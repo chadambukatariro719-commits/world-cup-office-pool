@@ -1,0 +1,6 @@
+{
+  "name": "FIFA World Cup Betting App",
+  "description": "A desktop-optimized multi-user FIFA World Cup betting applet with real-time leaderboards, match simulations, and social lobby chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

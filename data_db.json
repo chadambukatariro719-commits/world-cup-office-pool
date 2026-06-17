@@ -1,0 +1,234 @@
+{
+  "matches": [
+    {
+      "id": "m_1",
+      "homeTeam": "Argentina",
+      "awayTeam": "France",
+      "status": "live",
+      "homeScore": 2,
+      "awayScore": 2,
+      "scorer": "Messi",
+      "homePlayers": [
+        "Messi",
+        "Alvarez",
+        "Di Maria",
+        "Mac Allister",
+        "Fernandez"
+      ],
+      "awayPlayers": [
+        "Mbappe",
+        "Griezmann",
+        "Giroud",
+        "Dembele",
+        "Tchouameni"
+      ],
+      "date": "Live Now - 76'",
+      "odds": {
+        "home": 2.1,
+        "draw": 3.2,
+        "away": 2.8
+      }
+    },
+    {
+      "id": "m_2",
+      "homeTeam": "Brazil",
+      "awayTeam": "Croatia",
+      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "scorer": "",
+      "homePlayers": [
+        "Neymar",
+        "Vinicius Jr",
+        "Rodrygo",
+        "Richarlison",
+        "Casemiro"
+      ],
+      "awayPlayers": [
+        "Modric",
+        "Perisic",
+        "Kramaric",
+        "Kovacic",
+        "Pasalic"
+      ],
+      "date": "Scheduled - Today, 19:00",
+      "odds": {
+        "home": 1.65,
+        "draw": 3.8,
+        "away": 5.5
+      }
+    },
+    {
+      "id": "m_3",
+      "homeTeam": "England",
+      "awayTeam": "Germany",
+      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "scorer": "",
+      "homePlayers": [
+        "Kane",
+        "Bellingham",
+        "Saka",
+        "Foden",
+        "Rashford"
+      ],
+      "awayPlayers": [
+        "Musiala",
+        "Havertz",
+        "Fullkrug",
+        "Sane",
+        "Gundogan"
+      ],
+      "date": "Scheduled - Tomorrow, 14:00",
+      "odds": {
+        "home": 2.2,
+        "draw": 3.1,
+        "away": 2.9
+      }
+    },
+    {
+      "id": "m_4",
+      "homeTeam": "Spain",
+      "awayTeam": "Portugal",
+      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "scorer": "",
+      "homePlayers": [
+        "Morata",
+        "Yamal",
+        "Williams",
+        "Olmo",
+        "Pedri"
+      ],
+      "awayPlayers": [
+        "Ronaldo",
+        "Bruno Fernandes",
+        "Leao",
+        "Felix",
+        "Bernardo Silva"
+      ],
+      "date": "Scheduled - Tomorrow, 20:00",
+      "odds": {
+        "home": 2.3,
+        "draw": 3.1,
+        "away": 2.7
+      }
+    },
+    {
+      "id": "m_5",
+      "homeTeam": "Netherlands",
+      "awayTeam": "Uruguay",
+      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "scorer": "",
+      "homePlayers": [
+        "Depay",
+        "Gakpo",
+        "Simons",
+        "Weghorst",
+        "De Jong"
+      ],
+      "awayPlayers": [
+        "Nunez",
+        "Suarez",
+        "Valverde",
+        "Bentancur",
+        "Pellistri"
+      ],
+      "date": "Scheduled - June 19, 15:00",
+      "odds": {
+        "home": 1.95,
+        "draw": 3.3,
+        "away": 3.4
+      }
+    },
+    {
+      "id": "m_6",
+      "homeTeam": "Ghana",
+      "awayTeam": "Morocco",
+      "status": "scheduled",
+      "homeScore": 0,
+      "awayScore": 0,
+      "scorer": "",
+      "homePlayers": [
+        "Kudus",
+        "J. Ayew",
+        "Williams",
+        "Partey",
+        "Bukari"
+      ],
+      "awayPlayers": [
+        "En-Nesyri",
+        "Ziyech",
+        "Boufal",
+        "Hakimi",
+        "Ounahi"
+      ],
+      "date": "Scheduled - June 19, 21:00",
+      "odds": {
+        "home": 3.8,
+        "draw": 3.2,
+        "away": 1.85
+      }
+    },
+    {
+      "id": "m_7",
+      "homeTeam": "Japan",
+      "awayTeam": "Germany",
+      "status": "completed",
+      "homeScore": 2,
+      "awayScore": 1,
+      "scorer": "Mitoma",
+      "homePlayers": [
+        "Mitoma",
+        "Minamino",
+        "Doan",
+        "Asano",
+        "Kubo"
+      ],
+      "awayPlayers": [
+        "Musiala",
+        "Havertz",
+        "Fullkrug",
+        "Sane",
+        "Gundogan"
+      ],
+      "date": "Completed",
+      "odds": {
+        "home": 4.8,
+        "draw": 3.6,
+        "away": 1.55
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "u_1781628524407_942oo",
+      "nickname": "Chads",
+      "points": 0,
+      "correctWinners": 0,
+      "correctScores": 0,
+      "correctScorers": 0,
+      "avatar": "https://api.dicebear.com/7.x/pixel-art/svg?seed=Chads",
+      "createdAt": "2026-06-16T16:48:44.407Z"
+    }
+  ],
+  "bets": [],
+  "messages": [
+    {
+      "id": "welcome_msg",
+      "nickname": "Lobby Bot ⚽",
+      "text": "Welcome to the World Cup Multi-User Betting Hub! Enter your nickname to start prediction battles!",
+      "timestamp": "06:34 PM"
+    },
+    {
+      "id": "msg_1781628524407",
+      "nickname": "Lobby Bot ⚽",
+      "text": "🎉 Player \"Chads\" has joined the betting league!",
+      "timestamp": "06:48 PM"
+    }
+  ]
+}
